@@ -1,0 +1,170 @@
+
+SQL*Plus: Release 21.0.0.0.0 - Production on Mon Mar 9 09:09:41 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle.  All rights reserved.
+
+Connected.
+
+TBL		ID
+------- ----------
+LABEL
+------------------------------------------------------------------------------------------------------------------------
+Booking 	 1
+CONFIRMED
+
+Booking 	 2
+CONFIRMED
+
+Booking 	 3
+CONFIRMED
+
+Booking 	 4
+BOOKED
+
+Booking 	 5
+CONFIRMED
+
+Booking 	 6
+CANCELLED
+
+Booking 	 7
+CONFIRMED
+
+Booking 	 8
+CONFIRMED
+
+Hall		 1
+Hall Alpha
+
+Hall		 2
+Hall Beta
+
+Hall		 3
+IMAX Dome
+
+Hall		 4
+Hall Delta
+
+Hall		 5
+Screen 1
+
+Hall		 6
+Screen 2
+
+Hall		 7
+VIP Lounge
+
+
+TBL		ID
+------- ----------
+LABEL
+------------------------------------------------------------------------------------------------------------------------
+Hall		 8
+Premiere Hall
+
+Hall		 9
+Director Cut
+
+Hall		10
+Ultra Screen
+
+Movie		 1
+Galactic Odyssey
+
+Movie		 2
+The Dark Hours
+
+Movie		 3
+Laughing Out Loud
+
+Movie		 4
+Hearts United
+
+Movie		 5
+Adrenaline Rush
+
+Movie		 6
+Shadow Realm
+
+Seat		 1
+A1-A
+
+Seat		 2
+A2-A
+
+Seat		 3
+B1-B
+
+Seat		 4
+B2-B
+
+Seat		 5
+C1-C
+
+Show		 1
+10-MAR-26 10:00
+
+
+TBL		ID
+------- ----------
+LABEL
+------------------------------------------------------------------------------------------------------------------------
+Show		 2
+10-MAR-26 14:00
+
+Show		 3
+11-MAR-26 18:30
+
+Show		 4
+10-MAR-26 11:00
+
+Show		 5
+12-MAR-26 20:00
+
+Show		 6
+10-MAR-26 13:00
+
+Show		 7
+11-MAR-26 17:00
+
+Show		 8
+12-MAR-26 21:00
+
+Theater 	 1
+CinePlex Central
+
+Theater 	 2
+Galaxy Cinemas North
+
+Theater 	 3
+Premier Screens East
+
+User		 1
+Alice Johnson
+
+User		 2
+Bob Smith
+
+User		 3
+Carol Davis
+
+User		 4
+David Miller
+
+User		 5
+Emma Wilson
+
+
+TBL		ID
+------- ----------
+LABEL
+------------------------------------------------------------------------------------------------------------------------
+User		 6
+Frank Brown
+
+
+46 rows selected.
+
+Disconnected from Oracle Database 21c Enterprise Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0

@@ -1,0 +1,31 @@
+
+SQL*Plus: Release 21.0.0.0.0 - Production on Mon Mar 9 09:15:11 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle.  All rights reserved.
+
+Connected.
+
+1 row created.
+
+
+Commit complete.
+
+
+TBL		    CNT
+------------ ----------
+Cancellation	      1
+Hall		     10
+Movie		      6
+Pricing 	      5
+Seat		      5
+Show		      8
+Theater 	      3
+Ticket		      8
+User		      6
+User_Booking	      8
+
+10 rows selected.
+
+Disconnected from Oracle Database 21c Enterprise Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0

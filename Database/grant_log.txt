@@ -1,0 +1,19 @@
+
+SQL*Plus: Release 21.0.0.0.0 - Production on Mon Mar 9 09:06:41 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle.  All rights reserved.
+
+Enter password: ERROR:
+ORA-12154: TNS:could not resolve the connect identifier specified
+
+
+Enter user-name: SP2-0306: Invalid option.
+Usage: CONN[ECT] [{logon|/|proxy} [AS {SYSDBA|SYSOPER|SYSASM|SYSBACKUP|SYSDG|SYSKM|SYSRAC}] [edition=value]]
+where <logon> ::= <username>[/<password>][@<connect_identifier>]
+      <proxy> ::= <proxyuser>[<username>][/<password>][@<connect_identifier>]
+Enter user-name: Enter password: ERROR:
+ORA-01005: null password given; logon denied
+
+
+SP2-0157: unable to CONNECT to ORACLE after 3 attempts, exiting SQL*Plus

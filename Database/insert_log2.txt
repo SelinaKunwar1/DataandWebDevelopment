@@ -1,0 +1,204 @@
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_TICKET_PRC) violated - parent key
+not found
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_TICKET_PRC) violated - parent key
+not found
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_TICKET_PRC) violated - parent key
+not found
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_TICKET_PRC) violated - parent key
+not found
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_TICKET_PRC) violated - parent key
+not found
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_TICKET_PRC) violated - parent key
+not found
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_TICKET_PRC) violated - parent key
+not found
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_TICKET_PRC) violated - parent key
+not found
+
+
+INSERT INTO Cancellation (CancellationID, CancellationTime, CancellationStatus, CancellationReason, TicketID)
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (SELINA.FK_CANCEL_TKT) violated - parent key
+not found
+
+
+
+Commit complete.
+

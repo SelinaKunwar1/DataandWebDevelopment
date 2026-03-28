@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+
+# NuGet package folder
+packages/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# OS files
+.DS_Store

@@ -1,0 +1,51 @@
+
+SQL*Plus: Release 21.0.0.0.0 - Production on Mon Mar 9 09:14:44 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle.  All rights reserved.
+
+Connected.
+
+  TICKETID TICKETNUMBER
+---------- --------------------------------------------------
+TICKETSTATUS
+--------------------------------------------------
+	 9 TKT-2026-0001
+ACTIVE
+
+	10 TKT-2026-0002
+ACTIVE
+
+	11 TKT-2026-0003
+ACTIVE
+
+
+  TICKETID TICKETNUMBER
+---------- --------------------------------------------------
+TICKETSTATUS
+--------------------------------------------------
+	12 TKT-2026-0004
+ACTIVE
+
+	13 TKT-2026-0005
+ACTIVE
+
+	14 TKT-2026-0006
+CANCELLED
+
+
+  TICKETID TICKETNUMBER
+---------- --------------------------------------------------
+TICKETSTATUS
+--------------------------------------------------
+	15 TKT-2026-0007
+ACTIVE
+
+	16 TKT-2026-0008
+ACTIVE
+
+
+8 rows selected.
+
+Disconnected from Oracle Database 21c Enterprise Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0

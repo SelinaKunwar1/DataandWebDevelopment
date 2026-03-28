@@ -1,0 +1,38 @@
+
+SQL*Plus: Release 21.0.0.0.0 - Production on Mon Mar 9 09:13:40 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle.  All rights reserved.
+
+Connected.
+
+PRICING_COUNT
+-------------
+	    0
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+1 row created.
+
+
+   PRICEID  ISHOLIDAY  ISRELEASE  BASEPRICE
+---------- ---------- ---------- ----------
+	 1	    0	       0       12.5
+	 2	    1	       0	 16
+	 3	    0	       1       18.5
+	 4	    1	       1	 22
+	 5	    0	       0	 20
+
+Disconnected from Oracle Database 21c Enterprise Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0

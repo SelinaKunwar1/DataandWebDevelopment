@@ -1,0 +1,70 @@
+Cinema Booking System - 3 Complex Form Queries
+
+1) UserTicketForm.aspx.cs - Ticket History Query
+------------------------------------------------
+SELECT t.TicketNumber,
+       m.MovieTitle,
+       th.TheaterName,
+       h.HallName,
+       s.ShowDate,
+       s.ShowTime,
+       se.SeatRow || se.SeatNumber AS SeatInfo,
+       p.BasePrice,
+       ub.BookingTime,
+       ub.PaymentStatus,
+       t.TicketStatus
+FROM User_Booking ub
+JOIN Ticket t     ON ub.BookingID  = t.BookingID
+JOIN Seat se      ON t.SeatID      = se.SeatID
+JOIN Pricing p    ON t.PriceID     = p.PriceID
+JOIN Show s       ON ub.ShowID     = s.ShowID
+JOIN Movie m      ON s.MovieID     = m.MovieID
+JOIN Hall h       ON s.HallID      = h.HallID
+JOIN Theater th   ON h.TheaterID   = th.TheaterID
+WHERE ub.UserID = :p_user_id
+  AND ub.BookingTime >= ADD_MONTHS(SYSDATE, -6)
+ORDER BY ub.BookingTime DESC;
+
+2) TheaterMovieForm.aspx.cs - Movies & Showtimes Query
+-------------------------------------------------------
+SELECT m.MovieTitle,
+       m.Genre,
+       m.Rating,
+       h.HallName,
+       h.HallType,
+       h.HallCapacity,
+       s.ShowDate,
+       s.ShowTime,
+       s.ShowType,
+       s.Language
+FROM Show s
+JOIN Movie m   ON s.MovieID   = m.MovieID
+JOIN Hall h    ON s.HallID    = h.HallID
+JOIN Theater t ON h.TheaterID = t.TheaterID
+WHERE t.TheaterID = :tid
+ORDER BY s.ShowDate, s.ShowTime, m.MovieTitle;
+
+3) MovieOccupancyForm.aspx.cs - Occupancy Analytics Query
+---------------------------------------------------------
+SELECT th.TheaterName,
+       th.TheaterLocation,
+       h.HallName,
+       h.HallType,
+       h.HallCapacity,
+       COUNT(t.TicketID) AS PaidTickets,
+       ROUND((COUNT(t.TicketID) / h.HallCapacity) * 100, 2) AS OccupancyPercentage
+FROM Theater th
+JOIN Hall h          ON th.TheaterID  = h.TheaterID
+JOIN Show s          ON h.HallID      = s.HallID
+JOIN User_Booking ub ON s.ShowID      = ub.ShowID
+JOIN Ticket t        ON ub.BookingID  = t.BookingID
+WHERE s.MovieID = :mid
+  AND UPPER(ub.PaymentStatus) = 'PAID'
+GROUP BY th.TheaterID,
+         th.TheaterName,
+         th.TheaterLocation,
+         h.HallID,
+         h.HallName,
+         h.HallType,
+         h.HallCapacity
+ORDER BY OccupancyPercentage DESC;

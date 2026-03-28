@@ -1,0 +1,333 @@
+INSERT INTO "User" (UserID, UserName, Phone, Email, Age)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO "User" (UserID, UserName, Phone, Email, Age)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO "User" (UserID, UserName, Phone, Email, Age)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO "User" (UserID, UserName, Phone, Email, Age)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO "User" (UserID, UserName, Phone, Email, Age)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO "User" (UserID, UserName, Phone, Email, Age)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Theater (TheaterID, TheaterName, TheaterLocation, TheaterEmail, TotalHalls)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Theater (TheaterID, TheaterName, TheaterLocation, TheaterEmail, TotalHalls)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Theater (TheaterID, TheaterName, TheaterLocation, TheaterEmail, TotalHalls)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Hall (HallID, HallName, HallCapacity, HallNumber, HallType, TheaterID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Movie (MovieID, MovieTitle, Genre, ReleaseDate, Rating)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Movie (MovieID, MovieTitle, Genre, ReleaseDate, Rating)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Movie (MovieID, MovieTitle, Genre, ReleaseDate, Rating)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Movie (MovieID, MovieTitle, Genre, ReleaseDate, Rating)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Movie (MovieID, MovieTitle, Genre, ReleaseDate, Rating)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Movie (MovieID, MovieTitle, Genre, ReleaseDate, Rating)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Show (ShowID, ShowTime, ShowDate, ShowType, Language, MovieID, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Show (ShowID, ShowTime, ShowDate, ShowType, Language, MovieID, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Show (ShowID, ShowTime, ShowDate, ShowType, Language, MovieID, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Show (ShowID, ShowTime, ShowDate, ShowType, Language, MovieID, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Show (ShowID, ShowTime, ShowDate, ShowType, Language, MovieID, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Show (ShowID, ShowTime, ShowDate, ShowType, Language, MovieID, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Show (ShowID, ShowTime, ShowDate, ShowType, Language, MovieID, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Show (ShowID, ShowTime, ShowDate, ShowType, Language, MovieID, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Seat (SeatID, SeatNumber, SeatRow, SeatType, SeatStatus, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Seat (SeatID, SeatNumber, SeatRow, SeatType, SeatStatus, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Seat (SeatID, SeatNumber, SeatRow, SeatType, SeatStatus, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Seat (SeatID, SeatNumber, SeatRow, SeatType, SeatStatus, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Seat (SeatID, SeatNumber, SeatRow, SeatType, SeatStatus, HallID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO User_Booking (BookingID, BookingStatus, BookingTime, PaymentStatus, ShowID, UserID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO User_Booking (BookingID, BookingStatus, BookingTime, PaymentStatus, ShowID, UserID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO User_Booking (BookingID, BookingStatus, BookingTime, PaymentStatus, ShowID, UserID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO User_Booking (BookingID, BookingStatus, BookingTime, PaymentStatus, ShowID, UserID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO User_Booking (BookingID, BookingStatus, BookingTime, PaymentStatus, ShowID, UserID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO User_Booking (BookingID, BookingStatus, BookingTime, PaymentStatus, ShowID, UserID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO User_Booking (BookingID, BookingStatus, BookingTime, PaymentStatus, ShowID, UserID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO User_Booking (BookingID, BookingStatus, BookingTime, PaymentStatus, ShowID, UserID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Ticket (TicketID, TicketNumber, TicketStatus, SeatID, PriceID, BookingID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+INSERT INTO Cancellation (CancellationID, CancellationTime, CancellationStatus, CancellationReason, TicketID)
+*
+ERROR at line 1:
+ORA-01950: no privileges on tablespace 'USERS'
+
+
+
+Commit complete.
+
